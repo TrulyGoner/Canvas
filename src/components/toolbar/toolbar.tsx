@@ -3,18 +3,22 @@ import type { Tool } from '../../entities/canvas';
 import { Icon, IconButton } from '../../shared/ui';
 import './toolbar.scss';
 
-const buttons: { id: Tool; icon: string }[] = [
+const tools: { id: Tool; icon: string }[] = [
   { id: 'brush', icon: 'brush' },
   { id: 'eraser', icon: 'eraser' },
 ];
 
-export function Toolbar() {
+interface ToolbarProps {
+  onClear?: () => void;
+}
+
+export function Toolbar({ onClear }: ToolbarProps) {
   const tool = useCanvasStore((s) => s.tool);
   const setTool = useCanvasStore((s) => s.setTool);
 
   return (
     <div className="toolbar">
-      {buttons.map((btn) => (
+      {tools.map((btn) => (
         <IconButton
           key={btn.id}
           active={tool === btn.id}
@@ -23,6 +27,11 @@ export function Toolbar() {
           <Icon name={btn.icon} />
         </IconButton>
       ))}
+      {onClear && (
+        <IconButton onClick={onClear}>
+          <Icon name="trash" />
+        </IconButton>
+      )}
     </div>
   );
 }
