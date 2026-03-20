@@ -1,0 +1,20 @@
+.icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border: 2px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+
+  &:hover {
+    background: var(--color-surface-hover);
+  }
+
+  &--active {
+    border-color: var(--color-accent);
+    background: var(--color-accent-bg);
+  }
+}

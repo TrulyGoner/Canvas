@@ -1,0 +1,1 @@
+export { BRUSH_WIDTH, ERASER_WIDTH, BRUSH_COLOR, STORAGE_KEY } from './canvas';
