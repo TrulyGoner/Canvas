@@ -39,6 +39,5 @@ npm run dev
 src/
 ├── shared/        # UI-компоненты, константы, стили
 ├── entities/      # Zustand-стор (инструмент, состояние рисования)
-├── components/    # Toolbar
-└── widgets/       # DrawingCanvas — основной холст
+└── widgets/       # DrawingCanvas — основной холст, toolbar
 ```
