@@ -1,4 +1,5 @@
-import type { RefObject } from 'react';
+import type {RefObject} from 'react';
+import {memo} from 'react';
 import './drawingCanvas.scss';
 
 interface DrawingCanvasProps {
@@ -9,7 +10,7 @@ interface DrawingCanvasProps {
   onPointerLeave: () => void;
 }
 
-export function DrawingCanvas({
+export const DrawingCanvas  = memo(function DrawingCanvas({
   canvasRef,
   onPointerDown,
   onPointerMove,
@@ -27,4 +28,4 @@ export function DrawingCanvas({
       />
     </div>
   );
-}
+});
