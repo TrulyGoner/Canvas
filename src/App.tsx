@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { Toolbar } from './components/toolbar';
+import { Toolbar } from './widgets/toolbar';
 import { DrawingCanvas, useDrawing } from './widgets/canvas';
 import './App.scss';
 

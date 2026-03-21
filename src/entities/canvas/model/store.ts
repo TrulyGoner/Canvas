@@ -13,9 +13,7 @@ interface CanvasStore {
   brushColor: string;
   isDrawing: boolean;
   setTool: (tool: Tool) => void;
-  setBrushWidth: (width: number) => void;
   setEraserWidth: (width: number) => void;
-  setBrushColor: (color: string) => void;
   setIsDrawing: (value: boolean) => void;
 }
 
@@ -26,8 +24,6 @@ export const useCanvasStore = create<CanvasStore>((set) => ({
   brushColor: DEFAULT_BRUSH_COLOR,
   isDrawing: false,
   setTool: (tool) => set({ tool }),
-  setBrushWidth: (brushWidth) => set({ brushWidth }),
   setEraserWidth: (eraserWidth) => set({ eraserWidth }),
-  setBrushColor: (brushColor) => set({ brushColor }),
   setIsDrawing: (isDrawing) => set({ isDrawing }),
 }));
